@@ -25,4 +25,4 @@ A smart full-stack Interview Preparation App built using the **MERN stack** (Mon
 **Auth**: JWT (JSON Web Tokens)
 
 
-By - Arvind Bhushan
+By - Arvind 
